@@ -1,0 +1,260 @@
+/* =============================================================
+   DESIGN COLLECTIVE — responsive.css
+   Breakpoints :
+     ≤ 1024px  : Tablet landscape
+     ≤  768px  : Tablet portrait
+     ≤  480px  : Mobile
+   ============================================================= */
+
+/* ── Tablet landscape ── */
+@media (max-width: 1024px) {
+
+  /* Navigation */
+  .header__nav {
+    display: none;
+  }
+
+  .header__burger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  /* Services */
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services__grid .service-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 480px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    min-width: calc(50% - 14px);
+  }
+
+  /* Team */
+  .team__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* About */
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about__visual {
+    min-height: 360px;
+  }
+
+  .about__image-overlay {
+    background: linear-gradient(to bottom, rgba(15,23,42,.1) 0%, rgba(15,23,42,.6) 100%);
+  }
+
+  /* Contact */
+  .contact__inner {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ── Tablet portrait ── */
+@media (max-width: 768px) {
+
+  /* Header */
+  .header__inner {
+    height: 68px;
+  }
+
+  .mobile-menu {
+    top: 68px;
+  }
+
+  /* Hero */
+  .hero__content {
+    padding-top: 100px;
+  }
+
+  .hero__title {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  /* Services */
+  .services__grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-inline: auto;
+  }
+
+  .services__grid .service-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    min-width: calc(100% - 0px);
+  }
+
+  /* Portfolio */
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Team */
+  .team__grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 520px;
+    margin-inline: auto;
+  }
+
+  /* Footer */
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer__social {
+    flex-wrap: wrap;
+  }
+
+  /* Back to top */
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* ── Mobile ── */
+@media (max-width: 480px) {
+
+  /* Container */
+  .container {
+    padding-inline: 20px;
+  }
+
+  /* Hero */
+  .hero__title {
+    font-size: clamp(2.25rem, 12vw, 3rem);
+  }
+
+  .hero__content {
+    padding-bottom: 60px;
+  }
+
+  .btn {
+    padding: 13px 26px;
+  }
+
+  /* Services – single column */
+  .services__grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  /* Team – 2 col but smaller */
+  .team__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    max-width: 100%;
+  }
+
+  .team-card__name {
+    font-size: 0.875rem;
+  }
+
+  /* Testimonials */
+  .testimonials__arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .testimonials__arrow svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  /* About */
+  .about__visual {
+    min-height: 280px;
+  }
+
+  /* Contact map */
+  .contact__map iframe {
+    height: 300px;
+  }
+
+  /* Footer */
+  .footer__inner {
+    gap: 28px;
+    padding-bottom: 36px;
+  }
+
+  /* Section headers */
+  .section-header {
+    margin-bottom: 36px;
+  }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero__image {
+    animation: none;
+    transform: scale(1);
+  }
+
+  .scroll-line {
+    animation: none;
+  }
+}
+
+/* ── High contrast mode ── */
+@media (prefers-contrast: more) {
+  :root {
+    --blue:    #0040CC;
+    --navy:    #000000;
+    --slate:   #1a1a1a;
+    --muted:   #4a4a4a;
+    --border:  #999999;
+  }
+
+  .btn--primary {
+    border: 2px solid white;
+  }
+
+  .btn--outline {
+    border-width: 3px;
+  }
+}

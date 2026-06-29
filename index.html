@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Design Collective – Studio de design intérieur, mode et graphisme. Créativité, précision et solutions sur mesure pour chaque projet." />
+  <meta name="keywords" content="design intérieur, mode, graphisme, studio de design, Design Collective" />
+  <meta property="og:title" content="Design Collective – If you can dream it, we can make it." />
+  <meta property="og:description" content="Studio créatif spécialisé en design intérieur, mode et graphisme." />
+  <meta property="og:type" content="website" />
+  <title>Design Collective – If you can dream it, we can make it.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header" role="banner">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="#home" class="header__logo" aria-label="Design Collective – Accueil">
+        <div class="logo-icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="34" height="34" rx="4" stroke="#2563EB" stroke-width="2"/>
+            <polyline points="8,28 18,8 28,28" stroke="#2563EB" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+            <line x1="12" y1="20" x2="24" y2="20" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-text--main">DESIGN</span>
+          <span class="logo-text--sub">COLLECTIVE</span>
+        </div>
+      </a>
+
+      <!-- Navigation desktop -->
+      <nav class="header__nav" aria-label="Navigation principale">
+        <ul class="nav__list" role="list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">About Us</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#team" class="nav__link">Teams</a></li>
+          <li><a href="#blog" class="nav__link">Blog</a></li>
+          <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <!-- Burger menu (mobile) -->
+      <button class="header__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile" aria-hidden="true">
+      <ul class="mobile-menu__list" role="list">
+        <li><a href="#home" class="mobile-menu__link">Home</a></li>
+        <li><a href="#about" class="mobile-menu__link">About Us</a></li>
+        <li><a href="#services" class="mobile-menu__link">Services</a></li>
+        <li><a href="#team" class="mobile-menu__link">Teams</a></li>
+        <li><a href="#blog" class="mobile-menu__link">Blog</a></li>
+        <li><a href="#portfolio" class="mobile-menu__link">Portfolio</a></li>
+        <li><a href="#contact" class="mobile-menu__link">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__bg" aria-hidden="true">
+        <!-- Unsplash image placeholder – living room interior -->
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80"
+          alt="Salon luxueux avec escalier moderne et mobilier contemporain"
+          class="hero__image"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal">Studio Créatif</p>
+        <h1 class="hero__title reveal reveal--delay-1" id="heroTitle">
+          If you can<br>dream it,<br>
+          <em>we can make it.</em>
+        </h1>
+        <a href="#services" class="btn btn--primary reveal reveal--delay-2">Découvrir nos services</a>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Ce que nous faisons</p>
+          <h2 class="section-title" id="servicesTitle">Nos Services</h2>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Carte 1 : Interior Design -->
+          <article class="service-card reveal reveal--delay-1" aria-label="Interior Design">
+            <div class="service-card__icon-wrap">
+              <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="4" y="18" width="40" height="26" rx="3" fill="white" fill-opacity="0.2" stroke="white" stroke-width="2"/>
+                <path d="M4 24h40" stroke="white" stroke-width="2"/>
+                <path d="M14 18V12a4 4 0 018 0v6" stroke="white" stroke-width="2"/>
+                <circle cx="24" cy="33" r="4" fill="white" fill-opacity="0.8"/>
+                <path d="M8 8l3 5h-3" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Interior Design</h3>
+            <p class="service-card__desc">Interior design transforms spaces into functional, harmonious environments that enhance daily living.</p>
+            <div class="service-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=75"
+                alt="Exemple de design intérieur moderne et épuré"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <a href="#contact" class="btn btn--outline">More Information</a>
+          </article>
+
+          <!-- Carte 2 : Fashion Design -->
+          <article class="service-card reveal reveal--delay-2" aria-label="Fashion Design">
+            <div class="service-card__icon-wrap">
+              <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M16 6l-8 10h8v26h16V16h8L32 6c0 0-3 4-8 4s-8-4-8-4z" fill="white" fill-opacity="0.2" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                <line x1="24" y1="10" x2="24" y2="42" stroke="white" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Fashion Design</h3>
+            <p class="service-card__desc">Fashion design expresses creativity through style, shaping garments that enhance identity, confidence, and everyday elegance.</p>
+            <div class="service-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=75"
+                alt="Modèle en tenue de haute couture dans une galerie"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <a href="#contact" class="btn btn--outline">More Information</a>
+          </article>
+
+          <!-- Carte 3 : Graphic Design -->
+          <article class="service-card reveal reveal--delay-3" aria-label="Graphic Design">
+            <div class="service-card__icon-wrap">
+              <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="18" r="10" fill="white" fill-opacity="0.15" stroke="white" stroke-width="2"/>
+                <path d="M24 8V6M24 30v2M36 18h2M6 18h2" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18 38h12M21 30v8M27 30v8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="18" r="5" fill="white" fill-opacity="0.7"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Graphic Design</h3>
+            <p class="service-card__desc">Graphic design communicates ideas through visual language, creating impactful, coherent compositions that elevate brands and enhance user experience.</p>
+            <div class="service-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=75"
+                alt="Station de travail graphisme avec écrans et logiciels de design"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <a href="#contact" class="btn btn--outline">More Information</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Ce que disent nos clients</p>
+          <h2 class="section-title testimonials__title" id="testimonialsTitle">Feedback from Our Clients</h2>
+        </div>
+
+        <div class="testimonials__slider" role="region" aria-label="Témoignages clients" aria-live="polite">
+          <div class="testimonials__track" id="testimonialsTrack">
+
+            <!-- Témoignage 1 -->
+            <article class="testimonial-card" aria-label="Témoignage de Amara Diallo">
+              <blockquote class="testimonial-card__quote">
+                <p>"Professional, fast, and incredibly talented. Our brand identity has never looked so strong. We highly recommend their services."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&q=75"
+                  alt="Portrait d'Amara Diallo"
+                  class="testimonial-card__avatar"
+                  loading="lazy"
+                />
+                <div>
+                  <cite class="testimonial-card__name">Amara Diallo</cite>
+                  <p class="testimonial-card__role">Founder of Reed Digital</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Témoignage 2 -->
+            <article class="testimonial-card" aria-label="Témoignage de Marcus Webb">
+              <blockquote class="testimonial-card__quote">
+                <p>"Professional, fast, and incredibly talented. Our brand identity has never looked so strong. We highly recommend their services."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=75"
+                  alt="Portrait de Marcus Webb"
+                  class="testimonial-card__avatar"
+                  loading="lazy"
+                />
+                <div>
+                  <cite class="testimonial-card__name">Marcus Webb</cite>
+                  <p class="testimonial-card__role">CEO of Lumière Studio</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Témoignage 3 -->
+            <article class="testimonial-card" aria-label="Témoignage de Yuki Tanaka">
+              <blockquote class="testimonial-card__quote">
+                <p>"Professional, fast, and incredibly talented. Our brand identity has never looked so strong. We highly recommend their services."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <img
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&q=75"
+                  alt="Portrait de Yuki Tanaka"
+                  class="testimonial-card__avatar"
+                  loading="lazy"
+                />
+                <div>
+                  <cite class="testimonial-card__name">Yuki Tanaka</cite>
+                  <p class="testimonial-card__role">Director of Form & Matter</p>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Témoignage 4 -->
+            <article class="testimonial-card" aria-label="Témoignage de James Laurent">
+              <blockquote class="testimonial-card__quote">
+                <p>"Professional, fast, and incredibly talented. Our brand identity has never looked so strong. We highly recommend their services."</p>
+              </blockquote>
+              <footer class="testimonial-card__footer">
+                <img
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&q=75"
+                  alt="Portrait de James Laurent"
+                  class="testimonial-card__avatar"
+                  loading="lazy"
+                />
+                <div>
+                  <cite class="testimonial-card__name">James Laurent</cite>
+                  <p class="testimonial-card__role">Art Director at Altitude</p>
+                </div>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Slider controls -->
+          <div class="testimonials__controls" aria-label="Contrôles du carousel">
+            <button class="testimonials__arrow testimonials__arrow--prev" id="prevBtn" aria-label="Témoignage précédent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Sélectionner un témoignage"></div>
+            <button class="testimonials__arrow testimonials__arrow--next" id="nextBtn" aria-label="Témoignage suivant">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about__visual" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=900&q=75"
+          alt="Designer en train de travailler dans un studio moderne"
+          class="about__image"
+          loading="lazy"
+        />
+        <div class="about__image-overlay"></div>
+      </div>
+      <div class="about__content">
+        <div class="about__text-wrap reveal">
+          <p class="section-eyebrow section-eyebrow--light">Notre approche</p>
+          <h2 class="about__title" id="aboutTitle">If you can dream it,<br>we can make it.</h2>
+          <p class="about__body">
+            My approach combines creativity, technical precision, and a strong attention to detail. I collaborate closely with clients to understand their vision, lifestyle, and constraints, and I develop tailored design solutions that enhance comfort, productivity, and visual identity.
+          </p>
+          <p class="about__body">
+            Whether it is residential, commercial, or hospitality design, I strive to deliver projects that are modern, sustainable, and aligned with the highest professional standards.
+          </p>
+          <a href="#contact" class="btn btn--primary">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PORTFOLIO ========== -->
+    <section class="portfolio" id="portfolio" aria-labelledby="portfolioTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Nos Réalisations</p>
+          <h2 class="section-title" id="portfolioTitle">Portfolio</h2>
+        </div>
+
+        <div class="portfolio__grid">
+
+          <article class="portfolio-card reveal reveal--delay-1">
+            <div class="portfolio-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800&q=75"
+                alt="Projet de design intérieur – salon minimaliste"
+                class="portfolio-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">If you can dream it, we can make it.</h3>
+              <p class="portfolio-card__desc">"Professional, fast, and incredibly talented. Our brand identity has never looked so strong."</p>
+              <a href="#" class="btn btn--primary btn--sm">Détails</a>
+            </div>
+          </article>
+
+          <article class="portfolio-card portfolio-card--dark reveal reveal--delay-2">
+            <div class="portfolio-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=75"
+                alt="Projet de design intérieur – couloir contemporain"
+                class="portfolio-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">If you can dream it, we can make it.</h3>
+              <p class="portfolio-card__desc">"Professional, fast, and incredibly talented. Our brand identity has never looked so strong."</p>
+              <a href="#" class="btn btn--outline-light btn--sm">Détails</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TEAM ========== -->
+    <section class="team" id="team" aria-labelledby="teamTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Qui nous sommes</p>
+          <h2 class="section-title" id="teamTitle">Our Team</h2>
+        </div>
+
+        <div class="team__grid">
+
+          <article class="team-card reveal reveal--delay-1" aria-label="Membre de l'équipe Sofia Bernard">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&h=400&fit=crop&q=75"
+                alt="Photo de Sofia Bernard, Directrice Créative"
+                class="team-card__img"
+                loading="lazy"
+              />
+              <div class="team-card__hover" aria-hidden="true">
+                <div class="team-card__social">
+                  <a href="#" aria-label="LinkedIn de Sofia Bernard" class="team-card__social-link">in</a>
+                  <a href="#" aria-label="Instagram de Sofia Bernard" class="team-card__social-link">ig</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Sofia Bernard</h3>
+            <p class="team-card__role">Directrice Créative</p>
+          </article>
+
+          <article class="team-card reveal reveal--delay-2" aria-label="Membre de l'équipe Karim Touré">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&q=75"
+                alt="Photo de Karim Touré, Designer Intérieur"
+                class="team-card__img"
+                loading="lazy"
+              />
+              <div class="team-card__hover" aria-hidden="true">
+                <div class="team-card__social">
+                  <a href="#" aria-label="LinkedIn de Karim Touré" class="team-card__social-link">in</a>
+                  <a href="#" aria-label="Instagram de Karim Touré" class="team-card__social-link">ig</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Karim Touré</h3>
+            <p class="team-card__role">Designer Intérieur</p>
+          </article>
+
+          <article class="team-card reveal reveal--delay-3" aria-label="Membre de l'équipe Léa Fontaine">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400&h=400&fit=crop&q=75"
+                alt="Photo de Léa Fontaine, Styliste Mode"
+                class="team-card__img"
+                loading="lazy"
+              />
+              <div class="team-card__hover" aria-hidden="true">
+                <div class="team-card__social">
+                  <a href="#" aria-label="LinkedIn de Léa Fontaine" class="team-card__social-link">in</a>
+                  <a href="#" aria-label="Instagram de Léa Fontaine" class="team-card__social-link">ig</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Léa Fontaine</h3>
+            <p class="team-card__role">Styliste Mode</p>
+          </article>
+
+          <article class="team-card reveal reveal--delay-1" aria-label="Membre de l'équipe Noah Essien">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=400&h=400&fit=crop&q=75"
+                alt="Photo de Noah Essien, Directeur Artistique"
+                class="team-card__img"
+                loading="lazy"
+              />
+              <div class="team-card__hover" aria-hidden="true">
+                <div class="team-card__social">
+                  <a href="#" aria-label="LinkedIn de Noah Essien" class="team-card__social-link">in</a>
+                  <a href="#" aria-label="Instagram de Noah Essien" class="team-card__social-link">ig</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="team-card__name">Noah Essien</h3>
+            <p class="team-card__role">Directeur Artistique</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT / LOCALISATION ========== -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact__inner">
+
+        <div class="contact__info reveal">
+          <p class="section-eyebrow section-eyebrow--blue">Nous trouver</p>
+          <h2 class="contact__title" id="contactTitle">Find our location!</h2>
+          <address class="contact__address">
+            <p>123 Avenue du Design<br>75008 Paris, France</p>
+            <p><a href="tel:+33100000000" class="contact__link">+33 1 00 00 00 00</a></p>
+            <p><a href="mailto:hello@designcollective.fr" class="contact__link">hello@designcollective.fr</a></p>
+          </address>
+          <a href="mailto:hello@designcollective.fr" class="btn btn--primary">Nous écrire</a>
+        </div>
+
+        <div class="contact__map reveal reveal--delay-2">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.1424836528437!2d2.294481415674622!3d48.85837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1680000000000!5m2!1sfr!2sfr"
+            width="100%"
+            height="420"
+            style="border:0; border-radius: 16px;"
+            allowfullscreen=""
+            loading="lazy"
+            title="Localisation Design Collective sur Google Maps"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Carte Google Maps montrant notre localisation"
+          ></iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <!-- Logo footer -->
+      <div class="footer__brand">
+        <a href="#home" class="header__logo footer__logo" aria-label="Design Collective – Retour en haut">
+          <div class="logo-icon logo-icon--white" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1" y="1" width="34" height="34" rx="4" stroke="white" stroke-width="2"/>
+              <polyline points="8,28 18,8 28,28" stroke="white" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+              <line x1="12" y1="20" x2="24" y2="20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="logo-text logo-text--white">
+            <span class="logo-text--main">DESIGN</span>
+            <span class="logo-text--sub">COLLECTIVE</span>
+          </div>
+        </a>
+        <p class="footer__tagline">If you can dream it,<br>we can make it.</p>
+      </div>
+
+      <!-- Navigation footer -->
+      <nav class="footer__nav" aria-label="Navigation pied de page">
+        <ul class="footer__nav-list" role="list">
+          <li><a href="#about" class="footer__nav-link">About Us</a></li>
+          <li><a href="#services" class="footer__nav-link">Services</a></li>
+          <li><a href="#portfolio" class="footer__nav-link">Portfolio</a></li>
+          <li><a href="#blog" class="footer__nav-link">Blog</a></li>
+          <li><a href="#contact" class="footer__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Social links -->
+      <div class="footer__social">
+        <a href="#" class="footer__social-link" aria-label="Design Collective sur Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Design Collective sur Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Design Collective sur YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"></polygon></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Design Collective sur X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copyright">© <span id="year"></span> Design Collective. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" title="Retour en haut">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
